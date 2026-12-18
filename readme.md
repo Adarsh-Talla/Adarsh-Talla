@@ -41,7 +41,7 @@ class AdarshTalla:
         ]
         self.focus_areas = [
             "Business & Data Analytics",
-            "Financial Valuation & Risk",
+            "Financial Valuation (DCF) & Risk",
             "Trade Finance & FinTech",
             "Python Automation & Web Tools",
         ]
@@ -82,6 +82,7 @@ class AdarshTalla:
   <img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel and DCF modeling" />
   <img src="https://img.shields.io/badge/SPSS-052FAD?style=for-the-badge&logo=ibm&logoColor=white" alt="SPSS" />
   <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R" />
+  <img src="https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Chart.js" />
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib" />
   <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white" alt="Seaborn" />
   <img src="https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Machine Learning" />
@@ -97,16 +98,19 @@ class AdarshTalla:
   <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white" alt="GitHub Pages" />
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
 </p>
 
 ---
 
-## Featured Projects
+## Projects at a Glance
 
 | Project | Domain | Stack | What it does |
 | :--- | :--- | :--- | :--- |
+| **[nse-dcf-valuation](https://github.com/Adarsh-Talla/nse-dcf-valuation)** ([live app](https://adarsh-talla.github.io/nse-dcf-valuation/)) | Finance / Valuation | JavaScript, Chart.js, Python, GitHub Actions | FCFF DCF engine for Nifty 50 stocks with reverse DCF, CAPM WACC builder, sensitivity heatmap and a daily automated NSE data pipeline. |
 | **[india-job-radar](https://github.com/Adarsh-Talla/india-job-radar)** | Automation / Product | Python, ATS APIs | Automated daily job discovery and tracking pipeline for Indian fresher and early-career roles. |
 | **[job-resume-tailor-site](https://github.com/Adarsh-Talla/job-resume-tailor-site)** | Career utility / Web | HTML, JavaScript | Lightweight web tool to tailor a resume to a specific job description. |
 | **[Zomato-Analysis](https://github.com/Adarsh-Talla/Zomato-Analysis)** | Business intelligence | Power BI | Interactive executive dashboard turning raw Zomato operational data into business insights. |
@@ -118,6 +122,7 @@ class AdarshTalla:
 <summary><b>Quick guide: explore by role or interest</b></summary>
 <br />
 
+- **Hiring for equity research, valuation or finance roles?** Open the **[live DCF engine](https://adarsh-talla.github.io/nse-dcf-valuation/)** and run a Bear / Base / Bull valuation on any Nifty 50 stock.
 - **Hiring for analytics or business intelligence?** Start with **[Zomato-Analysis](https://github.com/Adarsh-Talla/Zomato-Analysis)** for dashboarding and executive storytelling.
 - **Hiring for product, program or automation roles?** See **[india-job-radar](https://github.com/Adarsh-Talla/india-job-radar)** and **[job-resume-tailor-site](https://github.com/Adarsh-Talla/job-resume-tailor-site)**, both built to solve a real workflow bottleneck end to end.
 - **Curious about tech and ML builds?** Explore **[Face-Mask-Detection](https://github.com/Adarsh-Talla/Face-Mask-Detection)** or try a match on **[wizards_chess](https://github.com/Adarsh-Talla/wizards_chess)**.
