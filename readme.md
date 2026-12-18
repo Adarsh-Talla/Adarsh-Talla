@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=210&section=header&text=Adarsh%20Talla&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=MBA%20(MANIT%20Bhopal)%20%7C%20Analytics%2C%20Finance%20%26%20Product%20%7C%20Tech%20Builder&descSize=17&descAlignY=62&animation=fadeIn" alt="Adarsh Talla header banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=220&section=header&text=Adarsh%20Talla&fontSize=52&fontColor=FFFFFF&fontAlignY=40&desc=MBA%20at%20MANIT%20Bhopal%20-%20Analytics%2C%20Finance%20and%20Product&descSize=18&descAlignY=62" alt="Adarsh Talla - MBA at MANIT Bhopal" />
 
 <!-- Typing banner -->
 <a href="https://github.com/Adarsh-Talla">
@@ -18,7 +18,7 @@
   <a href="https://github.com/Adarsh-Talla?tab=repositories">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="mailto:adarshtalla03@gmail.com">
+  <a href="mailto:adarshh226@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=Adarsh-Talla&label=Profile%20views&color=06B6D4&style=for-the-badge" alt="Profile views" />
@@ -123,15 +123,6 @@ class AdarshTalla:
 - **Curious about tech and ML builds?** Explore **[Face-Mask-Detection](https://github.com/Adarsh-Talla/Face-Mask-Detection)** or try a match on **[wizards_chess](https://github.com/Adarsh-Talla/wizards_chess)**.
 
 </details>
-
----
-
-## GitHub Stats
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Adarsh-Talla&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adarsh-Talla&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A" alt="Top languages" />
-</div>
 
 ---
 
